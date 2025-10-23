@@ -56,7 +56,7 @@ This project aims to replicate and enhance the functionalities of a standard sci
 
 ### 🤝 Contributing
 
-Contributions are welcome! If you’d like to improve the UI, add more functions, or fix bugs:
+Contributions are welcome! If you’d like to improve the UI, add more functions, or fix bugs:                                            
 
 1. Fork this repository
 2. Create a new branch (`feature/new-function`)
